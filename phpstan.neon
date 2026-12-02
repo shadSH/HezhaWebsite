@@ -1,0 +1,20 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+    - vendor/nesbot/carbon/extension.neon
+
+parameters:
+
+    paths:
+        - app/
+
+    # Level 10 is the highest level
+    level: 5
+
+    excludePaths:
+            - app/Http/Resources/*
+
+    ignoreErrors:
+        # Used by models in modules/, which are outside the analysed paths.
+        - identifier: trait.unused
+          path: app/Traits/HasSearchableFields.php
+#
