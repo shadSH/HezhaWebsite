@@ -6,8 +6,7 @@ import { initializeTheme } from "./hooks/use-appearance";
 import { initializeDirection } from "./hooks/use-direction";
 import { initI18n } from "./i18n";
 import { createPageResolver } from "./lib/pages";
-
-const appName = import.meta.env.VITE_APP_NAME || "Laravel";
+import { site } from "../../modules/Website/App/resources/js/data/site";
 
 const resolvePage = createPageResolver(
     import.meta.glob("../../modules/Website/**/resources/js/pages/**/*.tsx"),
@@ -15,13 +14,13 @@ const resolvePage = createPageResolver(
 
 function bootstrap() {
     createInertiaApp({
-        title: (title) => `${title} - ${appName}`,
+        title: (title) => (title ? `${title} · ${site.name}` : site.name),
         resolve: resolvePage,
         setup({ el, App, props }) {
             createRoot(el).render(<App {...props} />);
         },
         progress: {
-            color: "#4B5563",
+            color: "#ff6a2b",
         },
     });
 

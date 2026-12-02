@@ -36,12 +36,13 @@
 
     {{-- Inline style to set the HTML background color based on our theme in website.css --}}
     <style>
+        /* Same values as --background in resources/css/website.css, so the first paint matches. */
         html {
-            background-color: oklch(1 0 0);
+            background-color: var(--background, oklch(0.982 0.004 75));
         }
 
         html.dark {
-            background-color: oklch(0.145 0 0);
+            background-color: var(--background, oklch(0.145 0.008 265));
         }
     </style>
 
@@ -51,14 +52,14 @@
     <title inertia>{{ config('app.name', 'Laravel') }}</title>
 
     <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
+    <link href="https://fonts.bunny.net/css?family=instrument-serif:400,400i&display=swap" rel="stylesheet" />
 
     @routes('website')
     @viteReactRefresh
     @vite(['resources/js/website.tsx'])
     @inertiaHead
 </head>
-<body class="font-axiforma antialiased" dir="{{ in_array(app()->getLocale(), ['ar', 'ku']) ? 'rtl' : 'ltr' }}">
+<body class="font-sans antialiased bg-background text-foreground" dir="{{ in_array(app()->getLocale(), ['ar', 'ku']) ? 'rtl' : 'ltr' }}">
 @inertia
 </body>
 </html>

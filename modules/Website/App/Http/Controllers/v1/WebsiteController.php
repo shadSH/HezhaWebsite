@@ -16,6 +16,39 @@ class WebsiteController extends Controller
         return Inertia::render('website/index');
     }
 
+    /*
+     * The showroom pages below read sample data on the frontend for now
+     * (modules/Website/App/resources/js/data/catalog.ts). When the catalog
+     * moves to the database, pass the records here as props instead.
+     */
+
+    public function products(): Response
+    {
+        return Inertia::render('website/products');
+    }
+
+    public function product(string $slug): Response
+    {
+        return Inertia::render('website/product', [
+            'slug' => $slug,
+        ]);
+    }
+
+    public function brands(): Response
+    {
+        return Inertia::render('website/brands');
+    }
+
+    public function about(): Response
+    {
+        return Inertia::render('website/about');
+    }
+
+    public function contact(): Response
+    {
+        return Inertia::render('website/contact');
+    }
+
     public function application(): Response
     {
         return Inertia::render('website/application');

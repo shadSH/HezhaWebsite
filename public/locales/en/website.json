@@ -1,1 +1,362 @@
-[]
+{
+    "currency": "IQD",
+    "common": {
+        "close": "Close",
+        "next": "Next",
+        "previous": "Previous",
+        "productsCount": "{{count}} products",
+        "productsCount_one": "{{count}} product",
+        "productsCount_other": "{{count}} products",
+        "skipToContent": "Skip to content",
+        "viewAll": "View all"
+    },
+    "nav": {
+        "home": "Home",
+        "shop": "Shop",
+        "watch": "Smartwatch",
+        "phone": "Mobile",
+        "brands": "Brands",
+        "about": "About",
+        "contact": "Visit us"
+    },
+    "header": {
+        "askUs": "Ask us",
+        "darkMode": "Switch to dark mode",
+        "lightMode": "Switch to light mode",
+        "language": "Language",
+        "mainNav": "Main navigation",
+        "menu": "Menu",
+        "openMenu": "Open menu"
+    },
+    "search": {
+        "title": "Search products",
+        "short": "Search",
+        "placeholder": "Search bands, cases, chargers, colors…",
+        "popular": "Browse categories",
+        "featured": "Featured",
+        "seeAll": "See all results",
+        "noResults": "Nothing found",
+        "noResultsHint": "Try another word, a color or a device name."
+    },
+    "whatsapp": {
+        "general": "Hi! I have a question about your accessories.",
+        "product": "Hi! Is the {{product}} in {{color}} available? ({{price}})"
+    },
+    "contact": {
+        "whatsapp": "Ask on WhatsApp",
+        "call": "Call us",
+        "directions": "Get directions"
+    },
+    "badge": {
+        "new": "New"
+    },
+    "brand": {
+        "none": "Unbranded",
+        "unbrandedChecked": "Unbranded, quality-checked"
+    },
+    "product": {
+        "ask": "Ask",
+        "backToShop": "Back to the shop",
+        "breadcrumb": "Breadcrumb",
+        "color": "Color",
+        "colors": "Colors",
+        "colorsCount": "{{count}} colors",
+        "colorsCount_one": "{{count}} color",
+        "colorsCount_other": "{{count}} colors",
+        "compatibility": "Fits",
+        "copied": "Link copied",
+        "features": "Highlights",
+        "howToBuy": "We don't sell online. Message us to check this color, or come to the store to see it and buy it.",
+        "inStore": "Available in store",
+        "notFound": "Product not found",
+        "notFoundText": "This product may have been removed, or its link has changed.",
+        "outOfStock": "Sold out in this color. Message us and we'll tell you when it's back.",
+        "priceNote": "Prices in Iraqi dinar. The final price is confirmed in store.",
+        "related": "You may also",
+        "relatedAccent": "like",
+        "relatedEyebrow": "More to see",
+        "save": "Save {{percent}}%",
+        "share": "Share",
+        "soldOut": "Sold out",
+        "specs": "Details"
+    },
+    "hours": {
+        "openNow": "Open now",
+        "closedNow": "Closed now",
+        "closed": "Closed",
+        "days": {
+            "0": "Sunday",
+            "1": "Monday",
+            "2": "Tuesday",
+            "3": "Wednesday",
+            "4": "Thursday",
+            "5": "Friday",
+            "6": "Saturday"
+        }
+    },
+    "footer": {
+        "about": "Smartwatch and mobile accessories in every color. Come see them, try them, and take home the one you like.",
+        "watch": "Smartwatch",
+        "phone": "Mobile",
+        "visit": "Visit the store",
+        "rights": "All rights reserved.",
+        "note": "Products and prices are shown for display. Buying happens in store."
+    },
+    "family": {
+        "black": "Black",
+        "white": "White",
+        "grey": "Grey & Silver",
+        "blue": "Blue",
+        "green": "Green",
+        "red": "Red",
+        "pink": "Pink",
+        "orange": "Orange",
+        "yellow": "Yellow",
+        "purple": "Purple",
+        "brown": "Brown",
+        "gold": "Gold",
+        "clear": "Clear"
+    },
+    "feature": {
+        "quickRelease": "Quick-release pins",
+        "sweatProof": "Sweat-proof",
+        "waterResistant": "Water resistant",
+        "breathable": "Breathable",
+        "adjustable": "Fully adjustable",
+        "handStitched": "Hand-stitched",
+        "magneticClasp": "Magnetic closure",
+        "shockproof": "Shock-absorbing",
+        "raisedEdges": "Raised edges",
+        "fullCoverage": "Full coverage",
+        "nineH": "9H hardness",
+        "fastCharge": "Fast charging",
+        "overheatProtection": "Overheat protection",
+        "portable": "Pocket size",
+        "magsafe": "MagSafe magnets",
+        "slimFit": "Slim fit",
+        "antiYellowing": "Won't turn yellow",
+        "wirelessCompatible": "Works with wireless charging",
+        "oleophobic": "Anti-fingerprint",
+        "bubbleFree": "Bubble-free fitting",
+        "gan": "GaN technology",
+        "multiPort": "Several ports",
+        "braided": "Braided nylon",
+        "dataSync": "Data transfer",
+        "passthrough": "Charges while charging",
+        "ledIndicator": "Battery lights",
+        "anc": "Noise cancelling",
+        "transparencyMode": "Transparency mode",
+        "longBattery": "Long battery life",
+        "wireless": "Wireless (Qi)",
+        "foreignObjectDetection": "Metal object detection",
+        "adjustableAngle": "Adjustable angle",
+        "aluminium": "Solid aluminium"
+    },
+    "spec": {
+        "material": "Material",
+        "size": "Size",
+        "warranty": "Warranty",
+        "hardness": "Hardness",
+        "input": "Input",
+        "weight": "Weight",
+        "output": "Output",
+        "ports": "Ports",
+        "length": "Length",
+        "capacity": "Capacity",
+        "battery": "Battery",
+        "connectivity": "Connection",
+        "thickness": "Thickness"
+    },
+    "value": {
+        "fkm": "Fluoroelastomer (FKM)",
+        "silicone": "Silicone",
+        "nylon": "Woven nylon",
+        "leather": "Genuine leather",
+        "stainless": "Stainless steel",
+        "braidedNylon": "Braided nylon",
+        "tpu": "TPU",
+        "polycarbonate": "Polycarbonate",
+        "temperedGlass": "Tempered glass",
+        "aluminium": "Aluminium",
+        "months3": "3 months",
+        "months6": "6 months",
+        "months12": "1 year"
+    },
+    "home": {
+        "metaTitle": "Smartwatch & mobile accessories",
+        "marquee": "Brands and categories",
+        "hero": {
+            "badge": "New colors every week",
+            "title": "Wear your",
+            "accent": "color.",
+            "subtitle": "Bands, cases, chargers and more for your smartwatch and phone, in more colors than you can count. See them in person at our store.",
+            "cta": "Explore the collection",
+            "visit": "Visit the store",
+            "inStore": "{{count}} colors in store today",
+            "inStore_one": "{{count}} color in store today",
+            "inStore_other": "{{count}} colors in store today",
+            "tryColor": "Tap a color",
+            "scroll": "Scroll down"
+        },
+        "stats": {
+            "products": "Products",
+            "brands": "Brands + unbranded",
+            "colors": "Colors"
+        },
+        "worlds": {
+            "eyebrow": "Two collections",
+            "title": "For your wrist and",
+            "accent": "your pocket.",
+            "description": "Everything for the smartwatch on your wrist and the phone in your hand, in one place.",
+            "watch": "Smartwatch",
+            "watchText": "Bands, cases, glass and chargers for Apple Watch, Galaxy Watch and more.",
+            "phone": "Mobile",
+            "phoneText": "Cases, chargers, cables, power banks and earbuds for every phone."
+        },
+        "categories": {
+            "eyebrow": "Categories",
+            "title": "Find it",
+            "accent": "faster.",
+            "all": "See all products"
+        },
+        "color": {
+            "eyebrow": "Shop by color",
+            "title": "Start with a",
+            "accent": "color.",
+            "description": "Pick a color and see everything we have in it, from bands to cables.",
+            "seeAll": "See everything in {{color}}"
+        },
+        "new": {
+            "eyebrow": "Just arrived",
+            "title": "New in",
+            "accent": "the store."
+        },
+        "brands": {
+            "eyebrow": "Brands",
+            "title": "Big names or",
+            "accent": "no name.",
+            "description": "We carry well-known brands and good unbranded pieces. Either way, we check every item before it goes on the shelf.",
+            "point1": "Every item checked by hand",
+            "point2": "Clear prices on everything",
+            "point3": "Warranty on branded products",
+            "cta": "See all brands",
+            "unbranded": "{{count}} quality-checked products",
+            "unbranded_one": "{{count}} quality-checked product",
+            "unbranded_other": "{{count}} quality-checked products"
+        },
+        "services": {
+            "see": "See it before you buy",
+            "seeText": "Hold it, try it on, and compare colors side by side.",
+            "fit": "Free fitting",
+            "fitText": "We put on screen protectors and swap watch bands for you.",
+            "tested": "Checked and genuine",
+            "testedText": "Every charger and cable is tested before it's sold.",
+            "prices": "Fair prices",
+            "pricesText": "The price you see here is the price in store."
+        },
+        "visit": {
+            "title": "Come see the colors",
+            "accent": "in person.",
+            "text": "Photos can't show how a band feels or how a color looks in daylight. Our store can."
+        }
+    },
+    "shop": {
+        "eyebrow": "The collection",
+        "title": "All",
+        "accent": "accessories",
+        "watchTitle": "Smartwatch accessories",
+        "phoneTitle": "Mobile accessories",
+        "description": "Browse, filter by color or brand, and message us about anything you like. Buying happens in store.",
+        "all": "All",
+        "anyPrice": "Any price",
+        "brand": "Brand",
+        "clear": "Clear all",
+        "color": "Color",
+        "empty": "Nothing matches",
+        "emptyText": "Try removing a filter or searching for something else.",
+        "filters": "Filters",
+        "offers": "Offers",
+        "onSale": "On offer only",
+        "price": "Price",
+        "results": "{{count}} products",
+        "results_one": "{{count}} product",
+        "results_other": "{{count}} products",
+        "searchPlaceholder": "Search in the collection…",
+        "showResults": "Show {{count}} products",
+        "showResults_one": "Show {{count}} product",
+        "showResults_other": "Show {{count}} products",
+        "sort": "Sort",
+        "sortFeatured": "Featured",
+        "sortNewest": "Newest",
+        "sortPriceAsc": "Price: low to high",
+        "sortPriceDesc": "Price: high to low",
+        "under": "Under {{price}}",
+        "world": "Type"
+    },
+    "brandsPage": {
+        "metaTitle": "Brands",
+        "eyebrow": "Brands we carry",
+        "title": "Good names,",
+        "accent": "honest choices.",
+        "description": "From well-known names to simple unbranded pieces, every product on our shelves is one we would use ourselves.",
+        "unbrandedTitle": "Unbranded, still good",
+        "unbrandedText": "Not every good accessory needs a famous name. These are simple, well made and cost less, and we check each one."
+    },
+    "about": {
+        "metaTitle": "About us",
+        "eyebrow": "About us",
+        "title": "Small things that make your devices",
+        "accent": "feel like yours.",
+        "intro": "We are a small store for smartwatch and mobile accessories. We believe the right band, case or charger should be easy to find, fair to buy, and nice to look at.",
+        "story": {
+            "title": "Why a showroom?",
+            "text1": "Colors look different on every screen. A band can look perfect in a photo and feel wrong on the wrist. So we keep it simple: this website shows you what we have, and the store is where you see, touch and choose.",
+            "text2": "Message us before you come and we'll set aside the color you want.",
+            "quote": "The right accessory is the one you forget you're wearing."
+        },
+        "numbers": {
+            "categories": "Categories"
+        },
+        "values": {
+            "eyebrow": "What we care about",
+            "title": "Four simple",
+            "accent": "promises.",
+            "see": "You see before you buy",
+            "seeText": "Every product on this site is on our shelves, ready to try.",
+            "color": "Color matters",
+            "colorText": "We stock many colors of each item, so you can match your style.",
+            "honest": "Honest about quality",
+            "honestText": "Branded or not, we tell you what something is and how long it will last.",
+            "help": "Help after you buy",
+            "helpText": "Need a different size, or a screen protector refitted? Just come back."
+        }
+    },
+    "contactPage": {
+        "metaTitle": "Visit us",
+        "eyebrow": "Visit & contact",
+        "title": "Come by, or",
+        "accent": "just ask.",
+        "description": "We don't sell online. Message us to check a color or a price, then pick it up at the store.",
+        "address": "Our store",
+        "openMap": "Open in Maps",
+        "hours": "Opening hours",
+        "reach": "Reach us",
+        "phone": "Phone",
+        "email": "Email",
+        "faqEyebrow": "Questions",
+        "faqTitle": "Good to",
+        "faqAccent": "know.",
+        "faq": {
+            "q1": "Can I order online?",
+            "a1": "No, this website is a showroom. Message us on WhatsApp to check a product, and we can keep it aside for you to pick up.",
+            "q2": "Are the prices on the website correct?",
+            "a2": "Yes, we keep them up to date. If a price changes, we'll tell you before you come.",
+            "q3": "Will it fit my watch or phone?",
+            "a3": "Each product lists the models it fits. Not sure? Send us your model and we'll check.",
+            "q4": "Do you install screen protectors?",
+            "a4": "Yes, for free when you buy one from us. It takes a few minutes.",
+            "q5": "Is there a warranty?",
+            "a5": "Most products have a warranty from 3 months to 1 year. You'll find it under Details on each product."
+        }
+    }
+}
